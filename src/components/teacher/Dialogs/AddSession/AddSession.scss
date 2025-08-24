@@ -1,0 +1,39 @@
+.add-session-dialog {
+  .add-popup {
+    width: 800px;
+
+    .more-session {
+      display: flex;
+      flex-wrap: wrap;
+      margin: 0px -6px;
+
+      .one-field-sesion {
+        max-width: 33.333333%;
+        flex: 0 0 33.333333%;
+        padding: 0 6px;
+      }
+    }
+
+    .add-session-row {
+      max-height: calc(100vh - 200px);
+      overflow-y: auto;
+      overflow-x: hidden;
+      padding: 0 10px;
+    }
+
+    .q-table__card {
+      box-shadow: unset !important;
+    }
+
+    .q-uploader {
+      box-shadow: unset !important;
+
+      .q-uploader__list {
+        border: 1px solid #dedede;
+      }
+    }
+  }
+  .custom-upload {
+    justify-content: center !important;
+  }
+}

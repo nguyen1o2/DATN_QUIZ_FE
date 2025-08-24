@@ -1,0 +1,22 @@
+table.table-structure {
+  width: 100%;
+  border-collapse: collapse;
+
+  tr {
+    border-bottom: 1px solid $gray;
+
+    td,
+    th {
+      padding: 10px 0;
+    }
+
+    &:nth-last-child(1) {
+      border-bottom: unset;
+    }
+  }
+}
+
+.row-content {
+    max-height: calc(100vh - 250px);
+    overflow-y: auto;
+}

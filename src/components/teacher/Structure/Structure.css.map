@@ -1,0 +1,9 @@
+{
+    "version": 3,
+    "mappings": "AAAA,AAAA,qBAAqB,CAAC;EAClB,MAAM,EAAE,cAAc;CAIzB;;AALD,AAEE,qBAFmB,GAEjB,GAAG,CAAC;EACJ,YAAY,EAAE,IAAI;CACnB",
+    "sources": [
+        "Structure.scss"
+    ],
+    "names": [],
+    "file": "Structure.css"
+}

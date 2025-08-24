@@ -1,0 +1,23 @@
+.tool-subject {
+    float: right;
+    display: flex;
+    margin-top: 5px;
+    font-size: 12px;
+}
+
+.tool-subject > div:hover {
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.tool-subject > div{
+    margin-left: 9px;
+}
+
+.tool-subject .add-credit{
+    color: $primary;
+}
+
+.tool-subject .delete-credit{
+    color: $negative;
+}

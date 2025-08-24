@@ -1,0 +1,28 @@
+.row-infor {
+  display: flex;
+  margin-bottom: 10px;
+
+  > div {
+    flex: 1;
+  }
+}
+
+.row-content {
+  max-height: calc(100% - 202px);
+  overflow-y: auto;
+
+  .correct-question{
+    color: $positive;
+  }
+}
+
+.row-infor-answer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+
+  > div {
+    width: 48%;
+    margin-bottom: 6px;
+  }
+}

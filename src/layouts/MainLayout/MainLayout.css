@@ -1,0 +1,23 @@
+.sidebar-left .q-item.active .q-focus-helper {
+  opacity: 0.15;
+  background: currentColor;
+}
+
+.tool-list {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: end;
+      -ms-flex-pack: end;
+          justify-content: flex-end;
+}
+
+.nodata {
+  background-image: url("../../assets//nodata.jpg");
+  background-size: 400px;
+  min-height: 400px;
+  background-repeat: no-repeat;
+  width: 100%;
+  background-position: 50%;
+}
+/*# sourceMappingURL=MainLayout.css.map */

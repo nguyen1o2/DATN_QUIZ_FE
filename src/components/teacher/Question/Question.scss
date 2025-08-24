@@ -1,0 +1,15 @@
+.table-sticky {
+  th:last-child,
+  td:last-child {
+    position: sticky !important;
+    right: 0;
+    z-index: 1;
+    background: #f5f5dc;
+  }
+}
+
+.question-content{
+  .tool-table{
+    text-align: right;
+  }
+}

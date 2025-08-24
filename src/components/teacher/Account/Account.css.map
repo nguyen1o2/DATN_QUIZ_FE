@@ -1,0 +1,9 @@
+{
+    "version": 3,
+    "mappings": "AAAA,AACI,aADS,GACP,GAAG,CAAC;EACF,OAAO,EAAE,gBAAgB;CAC5B",
+    "sources": [
+        "Account.scss"
+    ],
+    "names": [],
+    "file": "Account.css"
+}

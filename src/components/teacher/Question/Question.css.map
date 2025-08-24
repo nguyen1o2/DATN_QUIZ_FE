@@ -1,0 +1,9 @@
+{
+    "version": 3,
+    "mappings": "AAAA,AACE,aADW,CACX,EAAE,AAAA,WAAW;AADf,aAAa,CAEX,EAAE,AAAA,WAAW,CAAC;EACZ,QAAQ,EAAE,iBAAiB;EAC3B,KAAK,EAAE,CAAC;EACR,OAAO,EAAE,CAAC;EACV,UAAU,EAAE,OAAO;CACpB;;AAGH,AACE,iBADe,CACf,WAAW,CAAA;EACT,UAAU,EAAE,KAAK;CAClB",
+    "sources": [
+        "Question.scss"
+    ],
+    "names": [],
+    "file": "Question.css"
+}

@@ -1,0 +1,226 @@
+// app global css in SCSS form
+* {
+  font-family: "Open Sans";
+}
+
+/* width */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: #d3d3d3;
+  border-radius: 10px;
+}
+
+.q-field--outlined .q-field__control:hover:before {
+  border-color: #d2d2d2;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+.add-dialog {
+  max-height: calc(100vh - 200px);
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 0 10px;
+}
+
+@for $i from 1 through 100 {
+  .wp-#{$i} {
+    width: #{$i}#{"%"};
+  }
+}
+
+td.text-right.index-table {
+  width: 10px;
+}
+
+.mt-0 {
+  margin-top: 0;
+}
+
+.mb-10 {
+  margin-bottom: 10px;
+}
+
+.bold {
+  font-weight: bold;
+}
+
+.fs-12 {
+  font-size: 12px;
+}
+
+.fs-14 {
+  font-size: 14px;
+}
+
+.fs-16 {
+  font-size: 16px;
+}
+
+.iblock {
+  display: inline-block;
+}
+
+.mt-10 {
+  margin-top: 10px;
+}
+.mt-5 {
+  margin-top: 5px !important;
+}
+
+.mr-10 {
+  margin-right: 10px;
+}
+
+hr {
+  border-top: 1px solid $gray;
+}
+
+.w-100 {
+  width: 100%;
+}
+
+.title-location {
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.require {
+  color: red;
+}
+
+td.tool-table {
+  text-align: center;
+}
+
+td.tool-table i {
+  margin: 0 3px;
+}
+
+.button-icon {
+  cursor: pointer;
+}
+
+.btn-action {
+  width: 120px;
+}
+
+.box-infor {
+  padding: 30px;
+  background: #fff3cd;
+  border-radius: 5px;
+  color: #856404;
+}
+
+.add-popup {
+  width: 600px;
+  margin: 0 auto;
+  height: 100%;
+
+  form {
+    height: calc(100% - 62px);
+
+    .content-form {
+      max-height: calc(100% - 45px - 16px);
+      overflow-y: auto;
+      padding-right: 2px;
+    }
+  }
+}
+
+.require {
+  color: red;
+}
+
+.has-prefix {
+  overflow: hidden;
+  .q-field__control {
+    padding: 0 !important;
+
+    .q-field__prefix {
+      background: $gray;
+      padding: 0 10px;
+    }
+
+    input {
+      padding-left: 10px;
+      overflow: hidden;
+    }
+  }
+}
+
+.row-delete-inline {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+
+  label {
+    flex: 1;
+  }
+
+  .q-field__control:before {
+    border-radius: 0px;
+  }
+
+  .delete-button-suffix {
+    background: $negative;
+    font-size: $button-fs;
+    display: flex;
+    width: 70px;
+    color: white;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: 0.4s;
+  }
+
+  .delete-button-suffix:hover {
+    background: $negative-hover;
+  }
+}
+
+.title-form {
+  margin: 0px !important;
+  padding: 15px 0;
+}
+
+.base-card-form {
+  overflow: hidden !important;
+
+  .q-card__section {
+    height: calc(100% - 32px);
+    overflow: hidden !important;
+  }
+}
+
+.center {
+  text-align: center;
+}
+
+.table-sticky {
+  th:last-child,
+  td:last-child {
+    position: sticky !important;
+    right: 0;
+    z-index: 1;
+    background: #f5f5dc;
+  }
+}
+
+.click-able {
+  text-decoration: underline;
+  cursor: pointer;
+}

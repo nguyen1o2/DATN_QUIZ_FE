@@ -1,0 +1,41 @@
+
+
+.content-form {
+  .box-more-structure {
+    background-color: $bg-info;
+    padding: 10px;
+    > div {
+      margin-bottom: 5px;
+    }
+  }
+  .box-more-structure-2 {
+    background-color: $bg-info-2;
+    padding: 10px;
+    > div {
+      margin-bottom: 5px;
+    }
+  }
+
+  .content-add-strcuture {
+  }
+  .content-structure-detail {
+    .detail-structure {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 10px;
+
+      > div {
+        width: 48%;
+      }
+  }
+  }
+}
+
+.content-form.add-structure{
+    max-height: calc(100vh - 248px) !important;
+
+    .title-chapper{
+      color: $secondary;
+      margin-top: 20px;
+    }
+}

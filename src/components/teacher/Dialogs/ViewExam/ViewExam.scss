@@ -1,0 +1,36 @@
+.view-exam-dialog {
+  .add-popup {
+    width: 1000px;
+    .infor-exam {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 10px;
+      > div {
+        flex: 1;
+      }
+    }
+    .show-detail-question {
+        margin-bottom: 20px;
+        border-bottom: 1px solid $gray;
+        padding-bottom: 20px;
+      .row-question {
+        display: flex;
+        margin-bottom: 20px;
+        justify-content: space-between;
+        > div {
+          flex: 1;
+        }
+      }
+
+      .box-answer{
+          margin-top: 10px;
+          display: flex;
+          justify-content: space-between;
+          flex-wrap: wrap;
+          > div {
+              width: 48%;
+          }
+      }
+    }
+  }
+}

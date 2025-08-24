@@ -1,0 +1,48 @@
+.add-session-dialog .add-popup {
+  width: 800px;
+}
+
+.add-session-dialog .add-popup .more-session {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+  margin: 0px -6px;
+}
+
+.add-session-dialog .add-popup .more-session .one-field-sesion {
+  max-width: 33.333333%;
+  -webkit-box-flex: 0;
+      -ms-flex: 0 0 33.333333%;
+          flex: 0 0 33.333333%;
+  padding: 0 6px;
+}
+
+.add-session-dialog .add-popup .add-session-row {
+  max-height: calc(100vh - 200px);
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 0 10px;
+}
+
+.add-session-dialog .add-popup .q-table__card {
+  -webkit-box-shadow: unset !important;
+          box-shadow: unset !important;
+}
+
+.add-session-dialog .add-popup .q-uploader {
+  -webkit-box-shadow: unset !important;
+          box-shadow: unset !important;
+}
+
+.add-session-dialog .add-popup .q-uploader .q-uploader__list {
+  border: 1px solid #dedede;
+}
+
+.add-session-dialog .custom-upload {
+  -webkit-box-pack: center !important;
+      -ms-flex-pack: center !important;
+          justify-content: center !important;
+}
+/*# sourceMappingURL=AddSession.css.map */
